@@ -1,0 +1,3 @@
+Welcome to the societyrebirth wiki!
+
+More content to come...
